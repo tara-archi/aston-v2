@@ -1636,4 +1636,4 @@ n.addEventListener('click',function(){g.scrollBy({left:step()*per(),behavior:'sm
 g.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
 })();
 </script>
-</body></html>
+<script>(function(){var n=document.querySelector('.nav'),h=document.querySelector('.hero'),b=document.body,t=false;if(!n)return;function u(){t=false;n.classList.toggle('stuck',scrollY>8);if(h)b.classList.toggle('hero-out',h.getBoundingClientRect().bottom<=n.offsetHeight)}addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});addEventListener('resize',u);u()})();</script></body></html>
