@@ -894,7 +894,7 @@ body.stuck .bar.stuck,.bar.stuck{position:static}
 }
 </style><style>/*hero same as offers*/.mt-ah{position:relative;z-index:1;padding:40px 120px 24px;display:flex;flex-direction:column;gap:20px}.mt-cr{display:flex;align-items:center;gap:8px;font-size:12px;line-height:20px;color:#fff;text-transform:uppercase}.mt-cr a{transition:color .3s}.mt-cr a:hover{color:var(--c)}.mt-cr i{font-style:normal;color:var(--c)}.mt-ah h1{font-size:56px;font-weight:700;line-height:60px;letter-spacing:-1.28px;color:#fff;white-space:nowrap}.mt-le{margin-top:-4px;width:640px;max-width:100%;font-size:16px;line-height:24px;color:var(--sec)}@media(max-width:1100px){.mt-ah{padding-left:40px;padding-right:40px}}@media(max-width:1000px){.mt-ah h1{font-size:40px;line-height:44px;white-space:normal}}@media(max-width:700px){.mt-ah{padding:calc(15svh - 64px) 20px 4px;gap:12px}.mt-ah h1{font-size:34px;line-height:40px}.mt-le{width:auto;font-size:15px;line-height:22px;margin-top:0}}</style><style>/*filter left + tighter*/.mt-ah{padding-bottom:0}.mt-fb{padding-top:20px}@media(min-width:701px){.mt-sel{order:-1}.mt-cn{text-align:right}}@media(max-width:700px){.mt-ah{padding-bottom:0}.mt-fb{padding-top:16px}}</style><style>/*contact page*/
 .ct{position:relative;z-index:1}
-.ct-w{padding:24px 120px 120px}.ct-fw{max-width:768px}
+.ct-w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;padding:24px 120px 120px;align-items:stretch}.ct-fw{min-width:0}
 .ct-fw{min-width:0}
 .ct-f{display:flex;flex-direction:column;gap:28px}.ct-f[hidden]{display:none}
 .ct-tp{border:0;padding:0;margin:0;min-width:0}
@@ -974,6 +974,15 @@ body.stuck .bar.stuck,.bar.stuck{position:static}
 .ct-cl{display:flex;flex-direction:column;align-items:center;gap:2px;color:#8793aa}
 .ct-cl small{font-size:9px;letter-spacing:.6px}
 .ct-cker{margin-top:-20px}
+.ct-ph{position:relative;margin:0;min-height:560px;overflow:hidden;background:#091a36}
+.ct-im{position:absolute;inset:0;background:var(--img) center/cover no-repeat;transition:scale 1.2s var(--e)}
+.ct-ph:hover .ct-im{scale:1.04}
+.ct-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,21,36,0) 45%,rgba(12,21,36,.92) 100%)}
+.ct-ph figcaption{position:absolute;left:32px;right:32px;bottom:32px;z-index:1;display:flex;flex-direction:column;gap:8px}
+.ct-q{font-size:24px;font-weight:500;line-height:32px;color:#fff}
+.ct-qs{font-size:14px;line-height:22px;color:#c9cfdb;max-width:400px}
+@media(max-width:1100px){.ct-w{gap:40px}}
+@media(max-width:900px){.ct-w{grid-template-columns:1fr}.ct-ph{display:none}}
 </style></head><body>
 <div class="page">
 <header class="nav fig"><a class="logo" href="index.html"><img src="assets/logo.svg" alt="Aston" width="160" height="64"></a>
@@ -997,6 +1006,7 @@ body.stuck .bar.stuck,.bar.stuck{position:static}
 </form>
 <div class="ct-ok" id="ctok" hidden tabindex="-1"><span class="ct-oki" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h2>Thank you, <span id="ctnm"></span>.</h2><p>Your message about <b id="ctcg"></b> has been received. Our team will reply to <b id="ctem"></b> within one business day.</p><p class="ct-ref">Reference <b id="ctrf"></b></p><button type="button" class="ct-ag" id="ctag">SEND ANOTHER MESSAGE</button></div>
 </div>
+<figure class="ct-ph" aria-hidden="true"><div class="ct-im" style="--img:url(assets/hotel-priority.jpg)"></div><figcaption><span class="ct-q">We reply within one business day.</span><span class="ct-qs">For urgent requests during your stay, please contact the hotel front desk directly.</span></figcaption></figure>
 </section>
 </main>
 <footer class="foot">
