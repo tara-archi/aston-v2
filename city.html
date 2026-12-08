@@ -1041,6 +1041,19 @@ body.stuck .bar.stuck,.bar.stuck{position:static}
 .upi-a{margin:6px 0 0;font-size:11px;font-weight:600;letter-spacing:1.4px;color:var(--c)}
 .upi-s{flex:none;font-size:11px;font-weight:600;letter-spacing:1.2px;color:var(--c);border:1px solid rgba(246,230,202,.4);padding:5px 10px}
 @media(max-width:900px){.up-t{width:auto}.upl{grid-template-columns:1fr;row-gap:0}.upi+.upi{border-top:0}.up{padding-top:48px}.upi-n{font-size:17px}.up .h32{font-size:26px;white-space:normal}.up .titles p{white-space:normal;max-width:100%}}
+</style><style>/*mobile: read more + search/filter row*/
+.rm-b{display:none}
+@media(max-width:760px){
+.vtext h1+p.rm-c,.ctext h1+p.rm-c{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.vtext h1+p.rm-c.open,.ctext h1+p.rm-c.open{display:block;-webkit-line-clamp:unset}
+.rm-b{display:inline-flex;align-self:flex-start;align-items:center;gap:6px;margin-top:-2px;padding:4px 0;font:600 12px/16px Montserrat,sans-serif;letter-spacing:1.3px;color:var(--c);text-transform:uppercase;background:none;border:0;cursor:pointer}
+.rm-b[hidden]{display:none}
+.rm-b svg{transition:rotate .3s var(--e)}.rm-b[aria-expanded=true] svg{rotate:180deg}
+.vfilters{flex-wrap:nowrap!important;align-items:stretch;gap:10px!important}
+.vfilters .hs{order:1;flex:1 1 auto;width:auto!important;min-width:0;height:48px;margin:0!important}
+.vfilters .allf{order:2;flex:0 0 48px;width:48px;height:48px;padding:0!important;justify-content:center;font-size:0!important;gap:0!important;margin:0!important}
+.vfilters .allf svg{width:20px;height:20px}
+}
 </style></head><body>
 <div class="page">
 <div class="pattern-top" aria-hidden="true"><video autoplay muted loop playsinline preload="auto" poster="assets/pattern-top.png" width="887" height="425" aria-hidden="true" tabindex="-1"><source src="assets/moving-pattern.mp4" type="video/mp4"><source src="assets/moving-pattern.webm" type="video/webm"></video></div>
@@ -1820,4 +1833,8 @@ n.addEventListener('click',function(){g.scrollBy({left:step()*per(),behavior:'sm
 g.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
 })();
 </script>
-<script>(function(){var u=document.querySelector('.up');if(u&&!u.querySelector('.upi'))u.hidden=true})();</script></body></html>
+<script>(function(){var u=document.querySelector('.up');if(u&&!u.querySelector('.upi'))u.hidden=true})();</script><script>(function(){var p=document.querySelector('.vtext h1+p,.ctext h1+p');if(!p)return;p.classList.add('rm-c');var b=document.createElement('button');b.type='button';b.className='rm-b';b.setAttribute('aria-expanded','false');b.innerHTML='<span>Read more</span><svg width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7.5l5 5 5-5"/></svg>';p.after(b);
+function chk(){if(p.classList.contains('open'))return;b.hidden=p.scrollHeight<=p.clientHeight+2}
+b.addEventListener('click',function(){var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o);b.firstChild.textContent=o?'Read less':'Read more'});
+var f=document.querySelector('.vfilters .allf');if(f&&!f.getAttribute('aria-label'))f.setAttribute('aria-label','All filters');
+addEventListener('resize',chk);if(document.fonts)document.fonts.ready.then(chk);chk()})();</script></body></html>

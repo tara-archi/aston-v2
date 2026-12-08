@@ -1012,7 +1012,20 @@ body.stuck .bar.stuck,.bar.stuck{position:static}
 .fr-p{flex:none;width:96px;height:64px;background:var(--img) center/cover no-repeat;overflow:hidden;transition:scale .6s var(--e),filter .4s;filter:saturate(.9)}
 .fr:hover .fr-p{scale:1.04;filter:none}
 @media(max-width:600px){.fr{gap:14px;padding:12px 0}.fr-p{width:72px;height:48px}}
-</style><style>/*brands*/.bw{display:inline-block;font-family:Montserrat,sans-serif;line-height:1;color:#fff;white-space:nowrap}.bw[data-b=aston]{font-weight:300;letter-spacing:.32em;font-size:13px}.bw[data-b=harper]{font-weight:600;letter-spacing:.26em;font-size:12px}.bw[data-b=alana]{font-weight:500;letter-spacing:.34em;font-size:12px;font-style:italic}.bw[data-b=fave]{font-weight:700;letter-spacing:0;font-size:14px;text-transform:none}.bw[data-b=quest]{font-weight:800;letter-spacing:.16em;font-size:12px}.hbr{position:absolute;z-index:2;left:12px;top:12px;display:flex;align-items:center;height:28px;padding:0 12px;background:rgba(12,21,36,.78);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.18)}</style><style>/*brand logos*/.hbr{background:#f6e6ca;border:0;height:30px;padding:0 10px}.hbr img{display:block;height:auto;max-width:96px}</style><style>/*white logos*/.hbr img{filter:brightness(0) invert(1)}.bf-t[aria-pressed=true]{border-color:var(--c);background:rgba(246,230,202,.12);box-shadow:inset 0 0 0 1px var(--c)}.bf-t[aria-pressed=true]::after{background-color:var(--c);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14' fill='none' stroke='%230c1524' stroke-width='1.6'%3E%3Cpath d='m3.5 7.2 2.4 2.3 4.6-4.8'/%3E%3C/svg%3E")}.hbr{background:rgba(12,21,36,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.4)}</style><style>/*badge minimal*/.hbr{border:0;background:rgba(12,21,36,.6)}</style></head><body>
+</style><style>/*brands*/.bw{display:inline-block;font-family:Montserrat,sans-serif;line-height:1;color:#fff;white-space:nowrap}.bw[data-b=aston]{font-weight:300;letter-spacing:.32em;font-size:13px}.bw[data-b=harper]{font-weight:600;letter-spacing:.26em;font-size:12px}.bw[data-b=alana]{font-weight:500;letter-spacing:.34em;font-size:12px;font-style:italic}.bw[data-b=fave]{font-weight:700;letter-spacing:0;font-size:14px;text-transform:none}.bw[data-b=quest]{font-weight:800;letter-spacing:.16em;font-size:12px}.hbr{position:absolute;z-index:2;left:12px;top:12px;display:flex;align-items:center;height:28px;padding:0 12px;background:rgba(12,21,36,.78);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.18)}</style><style>/*brand logos*/.hbr{background:#f6e6ca;border:0;height:30px;padding:0 10px}.hbr img{display:block;height:auto;max-width:96px}</style><style>/*white logos*/.hbr img{filter:brightness(0) invert(1)}.bf-t[aria-pressed=true]{border-color:var(--c);background:rgba(246,230,202,.12);box-shadow:inset 0 0 0 1px var(--c)}.bf-t[aria-pressed=true]::after{background-color:var(--c);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 14' fill='none' stroke='%230c1524' stroke-width='1.6'%3E%3Cpath d='m3.5 7.2 2.4 2.3 4.6-4.8'/%3E%3C/svg%3E")}.hbr{background:rgba(12,21,36,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.4)}</style><style>/*badge minimal*/.hbr{border:0;background:rgba(12,21,36,.6)}</style><style>/*mobile: read more + search/filter row*/
+.rm-b{display:none}
+@media(max-width:760px){
+.vtext h1+p.rm-c,.ctext h1+p.rm-c{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.vtext h1+p.rm-c.open,.ctext h1+p.rm-c.open{display:block;-webkit-line-clamp:unset}
+.rm-b{display:inline-flex;align-self:flex-start;align-items:center;gap:6px;margin-top:-2px;padding:4px 0;font:600 12px/16px Montserrat,sans-serif;letter-spacing:1.3px;color:var(--c);text-transform:uppercase;background:none;border:0;cursor:pointer}
+.rm-b[hidden]{display:none}
+.rm-b svg{transition:rotate .3s var(--e)}.rm-b[aria-expanded=true] svg{rotate:180deg}
+.vfilters{flex-wrap:nowrap!important;align-items:stretch;gap:10px!important}
+.vfilters .hs{order:1;flex:1 1 auto;width:auto!important;min-width:0;height:48px;margin:0!important}
+.vfilters .allf{order:2;flex:0 0 48px;width:48px;height:48px;padding:0!important;justify-content:center;font-size:0!important;gap:0!important;margin:0!important}
+.vfilters .allf svg{width:20px;height:20px}
+}
+</style></head><body>
 <div class="page">
 <div class="pattern-top" aria-hidden="true"><video autoplay muted loop playsinline preload="auto" poster="assets/pattern-top.png" width="887" height="425" aria-hidden="true" tabindex="-1"><source src="assets/moving-pattern.mp4" type="video/mp4"><source src="assets/moving-pattern.webm" type="video/webm"></video></div>
 <header class="nav fig"><a class="logo" href="#"><img src="assets/logo.svg" alt="Aston" width="160" height="64"></a>
@@ -1783,4 +1796,8 @@ n.addEventListener('click',function(){g.scrollBy({left:step()*per(),behavior:'sm
 g.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
 })();
 </script>
-</body></html>
+<script>(function(){var p=document.querySelector('.vtext h1+p,.ctext h1+p');if(!p)return;p.classList.add('rm-c');var b=document.createElement('button');b.type='button';b.className='rm-b';b.setAttribute('aria-expanded','false');b.innerHTML='<span>Read more</span><svg width="12" height="12" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7.5l5 5 5-5"/></svg>';p.after(b);
+function chk(){if(p.classList.contains('open'))return;b.hidden=p.scrollHeight<=p.clientHeight+2}
+b.addEventListener('click',function(){var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o);b.firstChild.textContent=o?'Read less':'Read more'});
+var f=document.querySelector('.vfilters .allf');if(f&&!f.getAttribute('aria-label'))f.setAttribute('aria-label','All filters');
+addEventListener('resize',chk);if(document.fonts)document.fonts.ready.then(chk);chk()})();</script></body></html>
