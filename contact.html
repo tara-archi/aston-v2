@@ -1055,8 +1055,13 @@ body.stuck .bar.stuck,.bar.stuck{position:static}
 @media(max-width:700px){.ct-w::before{top:12px;left:20px;right:20px}}
 .ct-w::before{left:0;right:0;background:rgba(255,255,255,.12)}
 @media(max-width:1100px){.ct-w::before{left:0;right:0}}@media(max-width:700px){.ct-w::before{left:0;right:0}}
-</style></head><body>
+/*form full width, no side panel*/
+.ct-w{display:block}
+.ct-fw{max-width:none}
+.ct-ac{justify-content:space-between}
+</style><style id="ptv">.pattern-top video{display:block;width:100%;height:100%;object-fit:cover;animation:ptIn 1.8s var(--e) .1s both}@media(prefers-reduced-motion:reduce){.pattern-top video{animation:none}}@media(max-width:700px){.pattern-top{width:640px;height:307px;right:-150px;top:0;opacity:.85}.pattern-top::after{background:radial-gradient(ellipse 70% 62% at 62% 36%,rgba(12,21,36,.25) 0,rgba(12,21,36,.55) 55%,#0c1524 100%)}}</style></head><body>
 <div class="page">
+<div class="pattern-top" aria-hidden="true"><video autoplay muted loop playsinline preload="auto" poster="assets/pattern-top.png" width="887" height="425" aria-hidden="true" tabindex="-1"><source src="assets/moving-pattern.mp4" type="video/mp4"><source src="assets/moving-pattern.webm" type="video/webm"></video></div>
 <header class="nav fig"><a class="logo" href="index.html"><img src="assets/logo.svg" alt="Aston" width="160" height="64"></a>
 <nav class="links"><a href="index.html">HOTELS</a><a href="offers.html">OFFERS</a><a href="meetings.html">MEETINGS</a><a href="#">WEDDINGS</a><div class="pr"><button class="prb" type="button" aria-haspopup="true" aria-expanded="false">PRESS ROOM<img src="assets/chevron-down.svg" alt="" width="14" height="14"></button><div class="prm" role="menu"><a role="menuitem" href="news.html">News &amp; Press</a><a role="menuitem" href="articles.html">Articles</a></div></div></nav>
 <div class="navr"><img src="assets/nav-icon.svg" alt="" width="29" height="30"><div class="lg"><button class="lgb" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Change language"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true"><circle cx="8" cy="8" r="6.3"/><path d="M1.7 8h12.6M8 1.7c1.8 1.7 2.7 3.8 2.7 6.3S9.8 12.6 8 14.3C6.2 12.6 5.3 10.5 5.3 8S6.2 3.4 8 1.7z"/></svg><span>EN</span></button><div class="prm lgm" role="menu"><button type="button" role="menuitem" class="on" data-l="EN">English</button><button type="button" role="menuitem" data-l="ID">Bahasa Indonesia</button></div></div><a class="bn" href="search.html">BOOK NOW</a></div></header>
@@ -1077,7 +1082,6 @@ body.stuck .bar.stuck,.bar.stuck{position:static}
 </form>
 <div class="ct-ok" id="ctok" hidden tabindex="-1"><span class="ct-oki" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h2>Thank you, <span id="ctnm"></span>.</h2><p>Your message about <b id="ctcg"></b> has been received. Our team will reply to <b id="ctem"></b> as soon as possible.</p><p class="ct-ref">Reference <b id="ctrf"></b></p><button type="button" class="ct-ag" id="ctag">SEND ANOTHER MESSAGE</button></div>
 </div>
-<figure class="ct-ph" aria-hidden="true"><video autoplay muted loop playsinline preload="auto" poster="assets/pattern-top.png" width="887" height="510" tabindex="-1"><source src="assets/moving-pattern.mp4" type="video/mp4"><source src="assets/moving-pattern.webm" type="video/webm"></video><img src="assets/logo.svg" alt="" width="160" height="64"></figure>
 </section>
 </main>
 <footer class="foot">
@@ -1325,7 +1329,7 @@ m.addEventListener('click',function(e){if(e.target.closest('a'))close(false);var
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('mopen'))close(true)});
 if(btn)btn.addEventListener('click',function(){if(document.body.classList.contains('mopen'))setTimeout(function(){var x=m.querySelector('.mm2-x');x&&x.focus({preventScroll:true})},60)});
 })();
-</script><script>(function(){
+</script><script id="ptj">(function(){var v=document.querySelector(".pattern-top video");if(!v)return;v.muted=true;if(window.matchMedia("(prefers-reduced-motion:reduce)").matches){v.removeAttribute("autoplay");v.pause();return}var p=v.play();if(p&&p.catch)p.catch(function(){})})();</script><script>(function(){
 var f=document.getElementById('ctf');if(!f)return;
 var ok=document.getElementById('ctok'),ta=f.querySelector('textarea'),cnt=f.querySelector('.ct-cnt'),cb=f.querySelector('.ct-cb'),cap=f.querySelector('.ct-cap'),cker=f.querySelector('.ct-cker');
 
