@@ -1031,6 +1031,11 @@ body.stuck .bar.stuck,.bar.stuck{position:static}
 .ct-ph{background:#0c1524 url(assets/pattern-top@2x.png) 60% 50%/auto 100% no-repeat;border:1px solid rgba(255,255,255,.08)}
 .ct-ph::after{content:"";position:absolute;inset:0;background:rgba(12,21,36,.45)}
 .ct-ph img{position:absolute;left:50%;top:50%;width:46%;max-width:260px;height:auto;translate:-50% -50%;z-index:1}
+/*message smaller; panel follows form height*/
+.ct-g{grid-template-rows:none}
+.ct-ta{flex:none}
+.ct-ta textarea{flex:none;height:72px;min-height:72px}
+.ct-ph{min-height:0}
 </style></head><body>
 <div class="page">
 <header class="nav fig"><a class="logo" href="index.html"><img src="assets/logo.svg" alt="Aston" width="160" height="64"></a>
